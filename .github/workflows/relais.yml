@@ -26,4 +26,4 @@ jobs:
           OPENSKY_CLIENT_ID: ${{ secrets.OPENSKY_CLIENT_ID }}
           OPENSKY_CLIENT_SECRET: ${{ secrets.OPENSKY_CLIENT_SECRET }}
           OPENSKY_INGEST_KEY: ${{ secrets.OPENSKY_INGEST_KEY }}
-          SERVEUR_URL: ${{ secrets.SERVEUR_URL }}
+          SERVEUR_URL: ${{ secrets.SERVEUR_URL || vars.SERVEUR_URL }}
